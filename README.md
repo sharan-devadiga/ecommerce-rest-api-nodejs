@@ -97,8 +97,8 @@ UPDATE customermodel SET role = 1 WHERE email = 'you@example.com';
 
 ```json
 {
-  "name": "Asha",
-  "email": "asha@example.com",
+  "name": "sharu",
+  "email": "sharu@example.com",
   "phone": "9876543210",
   "address": "Chennai",
   "password": "Passw0rd@1"
@@ -113,7 +113,7 @@ The password needs 8 to 64 characters with an uppercase letter, a lowercase lett
 
 ```json
 {
-  "email": "asha@example.com",
+  "email": "sharu@example.com",
   "password": "Passw0rd@1"
 }
 ```
