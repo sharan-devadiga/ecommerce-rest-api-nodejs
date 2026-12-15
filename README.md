@@ -41,7 +41,7 @@ On Windows PowerShell use `copy .env.example .env`.
 Start the server:
 
 ```bash
-npm run dev
+npx nodemon
 ```
 
 The tables are created automatically on the first start. The API runs on `http://localhost:7000` by default.
