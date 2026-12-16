@@ -19,8 +19,8 @@ Built with Node.js, Express, PostgreSQL, Sequelize and JWT.
 You need Node.js 20 or newer and a running PostgreSQL server.
 
 ```bash
-git clone https://github.com/sharan-devadiga/ecommerce-api.git
-cd ecommerce-api
+git clone https://github.com/sharan-devadiga/ecommerce-rest-api-nodejs.git
+cd ecommerce-rest-api-nodejs
 npm install
 ```
 
