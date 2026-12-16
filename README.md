@@ -100,7 +100,7 @@ UPDATE customermodel SET role = 1 WHERE email = 'you@example.com';
   "name": "sharu",
   "email": "sharu@example.com",
   "phone": "9876543210",
-  "address": "Chennai",
+  "address": "Mangaluru",
   "password": "Passw0rd@1"
 }
 ```
