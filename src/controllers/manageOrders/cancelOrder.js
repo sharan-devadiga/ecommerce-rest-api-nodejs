@@ -1,9 +1,9 @@
 import { Router } from "express";
-import { authenticate } from "../../middlewears/authenticate.js";
 import initorderModel from "../../model/order.js";
 import { send, setErrResMsg } from "../../helper/responseHelper.js";
 import { RESPONSE } from "../../config/global.js";
 import { ORDER_STATUS } from "../../config/constants.js";
+import { authenticate } from "../../middlewares/authenticate.js";
 
 let router = Router();
 
@@ -28,10 +28,13 @@ export default router.put("/", authenticate, async (req, res) => {
     ) {
       return send(
         res,
-        setErrResMsg(RESPONSE.OTHER, "You cant Cancell Your Order"),
+        setErrResMsg(RESPONSE.OTHER, "You cant Cancel Your Order"),
       );
     }
-    await orderModel.update({ order_status: ORDER_STATUS.CANCELLED }, where);
+    await orderModel.update(
+      { order_status: ORDER_STATUS.CANCELLED },
+      { where },
+    );
     return send(res, RESPONSE.SUCCESS);
   } catch (error) {
     console.log("CancelOrder:", error);
